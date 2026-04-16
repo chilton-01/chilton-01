@@ -1,7 +1,4 @@
-# Hi, I'm Chill 👋
-
-M.Tech CSE (AIML) @ VIT Vellore · B.E ECE @ Rajalakshmi Engineering College  
-Building at the intersection of **reinforcement learning**, **NLP**, and **network security**.
+# This is CHILTON
 
 ---
 
