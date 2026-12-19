@@ -1,47 +1,47 @@
-# This is CHILTON
+## Profile snapshot
 
----
+<div align="center">
 
-## Featured Projects
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=chilton-01&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F221604577%3Fv%3D4" alt="chilton-01 hero visual" />
+</p>
 
-### 🏆 [Regime-Aware MARL Trading System](https://github.com/chilton-01/marl-trading-system)
-Multi-agent PPO trading on NIFTY-100 with a Gaussian HMM market regime detector.  
-**Sharpe 2.411 · Sortino 4.59 · Max Drawdown 0.69%** vs Buy&Hold Sharpe 1.006  
-`PyTorch` `PettingZoo` `hmmlearn` `XGBoost` `MAPPO`
+<p><b>Frontend or full-stack engineer</b></p>
 
----
+</div>
 
-### 🔬 [LLM Hallucination Detection via RAG](https://github.com/chilton-01/llm-hallucination-detection-rag)
-Dual-layer detector (bi-encoder + DeBERTa NLI) with conditional RAG regeneration on HaluEval QA.  
-**Phi-2: EM +0.285 · ROUGE-L +0.333** | TinyLlama: Detection Precision 0.933  
-`Transformers` `FAISS` `DeBERTa` `sentence-transformers` `Gradio`
+## About
 
----
+> Newbie Coder
 
-### 🛡️ [AT-AEES-MANET Adaptive Trust Routing](https://github.com/chilton-01/eer-manet-adaptive-routing)
-Extends EER-MANET-EFIAGNN with adaptive thresholds, on-off attack detection, and collusion filtering.  
-**Detection Rate 88.50%** (+9.24pp over base paper) · **FPR 2.8%** across 10 runs, 100 nodes  
-`Python` `GNN` `HLOA` `FCMVC` `Network Simulation`
+- 👥 **0** followers · **1** following
 
----
+*Small, useful work over vague claims.*
 
-### 📐 [CIFAR-10 Uncertainty Quantification](https://github.com/chilton-01/cifar10-uncertainty-mcd)
-Monte Carlo Dropout (T=50) with ECE analysis and Temperature Scaling calibration.  
-**Selective accuracy 98.50%** @ threshold 0.85 · High-conf misclassifications: 259 → **70**  
-`PyTorch` `Monte Carlo Dropout` `Temperature Scaling` `ECE`
+## Core toolkit
 
----
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=chilton-01&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F221604577%3Fv%3D4" alt="chilton-01 stack visual" />
+</p>
 
-## Tech
+## Selected work
 
-```
-Languages   Python · C · Java
-ML/DL       PyTorch · scikit-learn · XGBoost · HuggingFace Transformers
-RL          Stable-Baselines3 · PettingZoo · MAPPO
-NLP         sentence-transformers · FAISS · DeBERTa
-Tools       Git · Colab · Jupyter · MATLAB Simulink
-```
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=chilton-01&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F221604577%3Fv%3D4" alt="chilton-01 projects visual" />
+</p>
 
----
+## Let’s connect
 
-*Currently: M.Tech @ VIT Vellore (2025–2027) · Open to AI/ML Engineer roles*
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=chilton-01&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F221604577%3Fv%3D4" alt="chilton-01 social visual" />
+</p>
+
+<a href="https://github.com/chilton-01">GitHub</a>
+
+## Activity
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=chilton-01&theme=satan" alt="chilton-01 contribution activity" />
+</p>
+
+<p align="center"><sub>Chilton · <a href="https://www.gitskins.com/readme-generator?template=community-recruiter-ready-danv">Recruiter-ready</a> template by <a href="https://www.gitskins.com/creators/itzz-shantanu">@itzz-shantanu</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=recruiter">Recruiter-ready</a> by GitSkins · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
